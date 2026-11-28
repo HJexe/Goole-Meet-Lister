@@ -1,0 +1,6 @@
+{
+  "name": "MeetList",
+  "description": "Free Google Meet attendance capture, member list organizer, Excel exporter, and Chrome extension builder with zero paywalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

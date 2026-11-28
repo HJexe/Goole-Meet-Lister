@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MeetList Free</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>MeetList Free</h1>
+        <p id="meeting-meta" class="meta">Checking active Google Meet tab…</p>
+      </div>
+      <div class="header-controls">
+        <label class="toggle-label">
+          <input id="auto-track-toggle" type="checkbox" checked />
+          <span>Auto</span>
+        </label>
+        <button id="refresh-btn" class="btn-secondary" type="button">Capture</button>
+      </div>
+    </header>
+
+    <div class="actions">
+      <button id="export-excel-btn" class="btn-primary" type="button">Export Excel (.xlsx)</button>
+      <button id="export-csv-btn" class="btn-secondary" type="button">Export CSV</button>
+      <button id="copy-list-btn" class="btn-secondary" type="button">Copy List</button>
+    </div>
+
+    <div class="format-bar" role="group" aria-label="List format">
+      <button type="button" class="fmt-btn active" data-fmt="numbered">Numbered</button>
+      <button type="button" class="fmt-btn" data-fmt="names">Names Only</button>
+      <button type="button" class="fmt-btn" data-fmt="markdown">Markdown</button>
+    </div>
+
+    <div class="list-header">
+      <span id="member-count">0 members captured</span>
+      <div class="list-header-actions">
+        <label class="toggle-label">
+          <input id="include-duration-toggle" type="checkbox" />
+          <span>Include time</span>
+        </label>
+        <button id="clear-btn" class="link-danger" type="button">Clear</button>
+      </div>
+    </div>
+
+    <ul id="member-list" class="member-list"></ul>
+
+    <p id="status-msg" class="status-msg"></p>
+    <script src="xlsx-lite.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
